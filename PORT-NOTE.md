@@ -1,0 +1,1 @@
+OneSU fork used to build the android14-6.1 kernelsu.ko for SM-S926B (EZJB). See E:/projects/apks/onesu-s926b-port-design.md.
